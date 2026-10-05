@@ -4,4 +4,4 @@ To install StaffManager:
 3. Restart/Start your server
 4. Check config.yml and definitions.yml
 
-If you need, see [Confuguration](configuration page) if you need additional context that the comments dont give
+If you need, see the [configuration page](Configuration) if you need additional context that the comments dont give
