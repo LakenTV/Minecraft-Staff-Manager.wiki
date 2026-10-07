@@ -658,37 +658,39 @@ This means the progress bar transitions from red to yellow to green as progress 
 
 Controls the small status bar used by `{status-bar}`.
 
+---
+
 #### `full`
+
+**Default:** `&a#`
 
 Text used for completed status-bar positions.
 
-Default:
-
-`&a#`
+---
 
 #### `empty`
 
+**Default:** `&8-`
+
 Text used for incomplete status-bar positions.
 
-Default:
-
-`&8-`
+---
 
 #### `start`
 
+**Default:** `&7[`
+
 Text placed at the beginning of the bar.
 
-Default:
-
-`&7[`
+---
 
 #### `end`
 
+**Default:** `&7]`
+
 Text placed at the end of the bar.
 
-Default:
-
-`&7]`
+---
 
 #### `length`
 
@@ -697,7 +699,6 @@ Default:
 
 Sets the length of the status bar.
 
----
 
 ### `status.elements.promotion-section`
 
