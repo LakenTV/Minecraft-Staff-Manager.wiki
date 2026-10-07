@@ -1,0 +1,45 @@
+# Commands
+
+This page documents all commands provided by StaffManager, including their
+subcommands, arguments, permissions, and available options.
+
+## Command overview
+
+| Command | Description | Permission |
+|---|---|---|
+| `/promote` | Promotes a player to staff. | `staffmanager.command.promote` |
+| `/suspend` | Suspends a staff member. | `staffmanager.command.suspend` |
+| `/demote` | Removes a player's staff status. | `staffmanager.command.demote` |
+| `/staffban` | Staff-bans a player. | `staffmanager.command.staffban` |
+| `/punish` | Applies a configured punishment. | `staffmanager.command.punish` |
+| `/warn` | Warns a player. | `staffmanager.command.warn` |
+| `/activate` | Activates a player's staff status. | `staffmanager.command.activate` |
+| `/approve` | Approves a players staff egibility. | `staffmanager.command.approve` |
+| `/pardon` | Pardons a moderation action. | `staffmanager.command.pardon` |
+| `/status` | Displays a player's StaffManager status. | `staffmanager.command.status` |
+| `/listplayers` | Lists players known to StaffManager. | `staffmanager.command.listplayers` |
+| `/apply` | Displays staff application information. | `staffmanager.command.apply` |
+
+---
+
+# `/promote`
+
+**Description:** Promotes a player to a StaffManager staff rank.
+
+**What does it do?**  
+Sets the player's staff goal to the specified rank. The player does not immediately receive the target rank's permissions. Instead, their LuckPerms rank is set to the configured [trainee rank](../configuration#rankstrainee) while they progress toward their staff goal.
+
+**Usage(s):**
+
+- `/promote <player> <rank>`
+
+`<player>` **refers to** the player you want to promote.
+
+`<rank>` **refers to** the staff rank you want the player to work toward.
+
+**Permission(s):**
+
+- `staffmanager.command.promote` **gives access to** the command's functionality.
+
+**Default Permissions:**  
+None. Players cannot use any of the command's functionality by default.
