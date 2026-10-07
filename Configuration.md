@@ -94,7 +94,7 @@ Controls whether StaffManager logs information about the generation of configura
 
 **If `false`:** Text-element generation is not logged.
 
-### `debug.debug.tab-completion`
+### `debug.tab-completion`
 
 **Type:** `boolean`  
 **Default:** `false`
