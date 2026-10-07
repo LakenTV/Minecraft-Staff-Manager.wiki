@@ -580,45 +580,52 @@ Reusable elements can be referenced from screens using their corresponding place
 
 Controls the progress bar used by `{staff-playtime-progress-bar}`.
 
+---
+
 #### `full`
 
 The character or text used for completed progress.
 
-Default:
-
+**Default:**
 `{staff-playtime-progress-color}=`
+
+---
 
 #### `empty`
 
 The character or text used for incomplete progress.
 
-Default:
-
+**Default:**
 `&8-`
+
+---
 
 #### `start`
 
 The text placed at the beginning of the progress bar.
 
-Default:
-
+**Default:**
 `&7[`
+
+---
 
 #### `cursor`
 
 The cursor used to indicate the current progress position.
 
-Default:
-
+**Default:**
 `>`
+
+---
 
 #### `end`
 
 The text placed at the end of the progress bar.
 
-Default:
-
+**Default:**
 `&7]`
+
+---
 
 #### `length`
 
@@ -627,15 +634,21 @@ Default:
 
 Sets the length of the progress bar.
 
+---
+
 #### `color-stops`
 
-Controls the progress-bar color based on the current percentage.
+Controls the color of the progress bar based on its percentage.
 
-The default configuration uses:
+**Default:**
 
-- `0` → `#ff5555`
-- `50` → `#ffff55`
-- `100` → `#55ff55`
+| Progress | Color |
+|---:|---|
+| `0` | `#ff5555` |
+| `50` | `#ffff55` |
+| `100` | `#55ff55` |
+
+---
 
 This means the progress bar transitions from red to yellow to green as progress increases.
 
