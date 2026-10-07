@@ -2,5 +2,7 @@ Welcome to the Minecraft Staff Manager Wiki!, here you will see useful informati
 
 [New to StaffManager?](Introduction)
 
-To get started:
+You can find some useful pages here!
 [Install StaffManager](Installation)
+[In-Game Commands](Commands)
+[Configuration](Configuration)
