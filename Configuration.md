@@ -699,6 +699,7 @@ Text placed at the end of the bar.
 
 Sets the length of the status bar.
 
+---
 
 ### `status.elements.promotion-section`
 
