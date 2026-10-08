@@ -49,13 +49,13 @@ None. Players cannot use any of the command's functionality by default.
 **Description:** Suspends an already staff player, removing their lp permissions temporarily for a specified amount.
 
 **What does it do?**  
-It removes the players staff rank the moment the command is run, it will not let the player use any staff permissions for the duration, after the suspension expires, the player must manually do `/activate staff` to regain their staff permissions
+It removes the players staff rank the moment the command is run, it will not let the player use any staff permissions for the duration, after the suspension expires or when a admin runs `/pardon <player> moderation Suspension`, the player must manually do `/activate staff` to regain their staff permissions
 
 **Usage(s):**
 
-- `/suspend <player> <duration> [reason...]`
+- `/suspend <player> <duration> [#category] [reason...]`
 
-`<player>` **refers to** the player you want to promote.
+`<player>` **refers to** the player you want to suspend.
 
 `<duration>` **refers to** the duration their staff rank is suspended.
 
@@ -65,6 +65,51 @@ It removes the players staff rank the moment the command is run, it will not let
 **Permission(s):**
 
 - `staffmanager.command.suspend` **gives access to** the command's functionality.
+
+**Default Permissions:**  
+None. Players cannot use any of the command's functionality by default.
+
+# `/demote`
+
+**Description:** Demotes a player back to the default rank
+
+**What does it do?**  
+It removes the players staff rank the moment the command is run, the player must be promoted again to regain their staff perms
+
+**Usage(s):**
+
+- `/demote <player> [#category] [reason...]`
+
+`<player>` **refers to** the player you want to demote.
+
+**Can deny execution if:**
+- player is not staff
+
+**Permission(s):**
+
+- `staffmanager.command.demote` **gives access to** the command's functionality.
+
+**Default Permissions:**  
+None. Players cannot use any of the command's functionality by default.
+
+# `/staffban`
+
+**Description:** Blacklists a player from being promoted and gets demoted automatically
+
+**What does it do?**  
+It removes the players staff rank the moment the command is run, the player cannot be promoted until the staff ban expires or if an admin runs `/pardon <player> moderation StaffBan`.
+
+**Usage(s):**
+
+- `/staffban <player> <duration> [#category] [reason...]`
+
+`<player>` **refers to** the player you want to blacklist from staff.
+
+`<duration>` **refers to** the duration they must be blacklisted
+
+**Permission(s):**
+
+- `staffmanager.command.staffban` **gives access to** the command's functionality.
 
 **Default Permissions:**  
 None. Players cannot use any of the command's functionality by default.
