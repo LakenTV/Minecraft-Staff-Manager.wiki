@@ -22,6 +22,15 @@ subcommands, arguments, permissions, and available options.
 
 ---
 
+**Syntax Notes:**
+Before you proceding with this wiki page it is worth nothing that:
+* All category inputs must be prefixed with a `#`
+* Some keywords need to match Capitalization
+* The player input can contain a whitespace `0xA0` to filter offline from online players in the tab completion, this will leave an extra *"space"* before the player name, if this space bothers you, you can configure it to not filter online players altogether
+* The tab completion is your best friend for these commands, so if you dont have acess to the wiki, you can rely on the tab completion
+
+---
+
 # `/promote`
 
 **Description:** Promotes a player to a StaffManager staff rank.
@@ -141,6 +150,31 @@ It removes a players moderation such as Warns, Staff bans, Suspensions, ServerBa
 **Permission(s):**
 
 - `staffmanager.command.pardon` **gives access to** the command's functionality.
+
+**Default Permissions:**  
+None. Players cannot use any of the command's functionality by default.
+
+# `/punish`
+
+**Description:** Punishes a player accordingly the configuration of the categories
+
+**What does it do?**  
+It punishes a player acording to the category definition, if no higher action is set, `/punish` will use the maximum action available
+
+**Usage(s):**
+
+- `/punish <player> <category> [<category>|+<proof>]...`
+Note (if the syntax if too confusing): The syntax is valid as long as argument 1 is a player, argument 2 is a category, then you can append a proof by inserting text (can include spaces) prefixed with `+`, you can also add more categories by typing the name of the category prefixed with a `#`
+
+`<player>` **refers to** the player you want to punish.
+
+`<category>` **refers to** the category you want the player to be punished for. (REMEMBER: you must prefix it with `#` or else StaffManager wont recognise it)
+
+`<proof>` **refers to** the proof for punishing the player, each new `+` appends a new proof, so you can have multiple
+
+**Permission(s):**
+
+- `staffmanager.command.punish` **gives access to** the command's functionality.
 
 **Default Permissions:**  
 None. Players cannot use any of the command's functionality by default.
