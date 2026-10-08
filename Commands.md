@@ -7,7 +7,7 @@ subcommands, arguments, permissions, and available options.
 
 | Command | Description | Permission |
 |---|---|---|
-| `/promote` | Promotes a player to staff. | `staffmanager.command.promote` |
+| [`/promote`](#promote) | Promotes a player to staff. | `staffmanager.command.promote` |
 | `/suspend` | Suspends a staff member. | `staffmanager.command.suspend` |
 | `/demote` | Removes a player's staff status. | `staffmanager.command.demote` |
 | `/staffban` | Staff-bans a player. | `staffmanager.command.staffban` |
