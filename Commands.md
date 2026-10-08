@@ -113,3 +113,25 @@ It removes the players staff rank the moment the command is run, the player cann
 
 **Default Permissions:**  
 None. Players cannot use any of the command's functionality by default.
+
+# `/pardon`
+
+**Description:** Pardons a players moderation or offence
+
+**What does it do?**  
+It removes a players moderation such as Warns, Staff bans, Suspensions, ServerBans and Mutes (if moderation provider is set to STAFFMANAGER, if not you may need another command to do it), and/or offenses
+
+**Usage(s):**
+
+- `/pardon <player> moderation <moderationType>`
+
+`<player>` **refers to** the player you want to pardon.
+
+`<moderationType>` **refers to** .
+
+**Permission(s):**
+
+- `staffmanager.command.staffban` **gives access to** the command's functionality.
+
+**Default Permissions:**  
+None. Players cannot use any of the command's functionality by default.
