@@ -8,17 +8,17 @@ subcommands, arguments, permissions, and available options.
 | Command | Description | Permission |
 |---|---|---|
 | [`/promote`](#promote) | Promotes a player to staff. | `staffmanager.command.promote` |
-| `/suspend` | Suspends a staff member. | `staffmanager.command.suspend` |
-| `/demote` | Removes a player's staff status. | `staffmanager.command.demote` |
-| `/staffban` | Staff-bans a player. | `staffmanager.command.staffban` |
-| `/punish` | Applies a configured punishment. | `staffmanager.command.punish` |
-| `/warn` | Warns a player. | `staffmanager.command.warn` |
-| `/activate` | Activates a player's staff status. | `staffmanager.command.activate` |
-| `/approve` | Approves a players staff egibility. | `staffmanager.command.approve` |
-| `/pardon` | Pardons a moderation action. | `staffmanager.command.pardon` |
-| `/status` | Displays a player's StaffManager status. | `staffmanager.command.status` |
-| `/listplayers` | Lists players known to StaffManager. | `staffmanager.command.listplayers` |
-| `/apply` | Displays staff application information. | `staffmanager.command.apply` |
+| [`/suspend`](#suspend) | Suspends a staff member. | `staffmanager.command.suspend` |
+| [`/demote`](#demote) | Removes a player's staff status. | `staffmanager.command.demote` |
+| [`/staffban`](#staffban) | Staff-bans a player. | `staffmanager.command.staffban` |
+| [`/punish`](#punish) | Applies a configured punishment. | `staffmanager.command.punish` |
+| [`/warn`](#warn) | Warns a player. | `staffmanager.command.warn` |
+| [`/activate`](#activate) | Activates a player's staff status. | `staffmanager.command.activate` |
+| [`/approve`](#approve) | Approves a players staff egibility. | `staffmanager.command.approve` |
+| [`/pardon`](#pardon) | Pardons a moderation action. | `staffmanager.command.pardon` |
+| [`/status`](#status) | Displays a player's StaffManager status. | `staffmanager.command.status` |
+| [`/listplayers`](#listplayers) | Lists players known to StaffManager. | `staffmanager.command.listplayers` |
+| [`/apply`](#apply) | Displays staff application information. | `staffmanager.command.apply` |
 
 ---
 
