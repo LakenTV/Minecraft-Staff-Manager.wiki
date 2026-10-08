@@ -125,13 +125,22 @@ It removes a players moderation such as Warns, Staff bans, Suspensions, ServerBa
 
 - `/pardon <player> moderation <moderationType>`
 
+- `/pardon <player> offense [<category> | <action>]`
+
+
 `<player>` **refers to** the player you want to pardon.
 
-`<moderationType>` **refers to** .
+`<moderationType>` **refers to** the action you want to pardon they include [Mute, ServerBan (not Ban), Suspend and StaffBan] they must be typed as they are, matching capitals.
+
+`<category>` **refers to** The filter used to clear all offenses that its category is the input.
+
+`<action>` **refers to** The filter used to clear all offenses that were created in that context action typed (KEEP IN MIND: this does not pardon any moderations `/pardon Alex offence SERVERBAN` will not unban Alex, for that you need to use `/pardon Alex moderation ServerBan`).
+
+**Syntax Note:** You can and are encouraged to use both filters for `/pardon <player> offense [<category> | <action>]`.
 
 **Permission(s):**
 
-- `staffmanager.command.staffban` **gives access to** the command's functionality.
+- `staffmanager.command.pardon` **gives access to** the command's functionality.
 
 **Default Permissions:**  
 None. Players cannot use any of the command's functionality by default.
