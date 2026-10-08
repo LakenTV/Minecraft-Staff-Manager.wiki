@@ -43,3 +43,28 @@ Sets the player's staff goal to the specified rank. The player does not immediat
 
 **Default Permissions:**  
 None. Players cannot use any of the command's functionality by default.
+
+# `/suspend`
+
+**Description:** Suspends an already staff player, removing their lp permissions temporarily for a specified amount.
+
+**What does it do?**  
+It removes the players staff rank the moment the command is run, it will not let the player use any staff permissions for the duration, after the suspension expires, the player must manually do `/activate staff` to regain their staff permissions
+
+**Usage(s):**
+
+- `/suspend <player> <duration> [reason...]`
+
+`<player>` **refers to** the player you want to promote.
+
+`<duration>` **refers to** the duration their staff rank is suspended.
+
+**Can deny execution if:**
+- player is not staff
+
+**Permission(s):**
+
+- `staffmanager.command.suspend` **gives access to** the command's functionality.
+
+**Default Permissions:**  
+None. Players cannot use any of the command's functionality by default.
