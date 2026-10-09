@@ -13,7 +13,7 @@ subcommands, arguments, permissions, and available options.
 | [`/staffban`](#staffban) | Staff-bans a player. | `staffmanager.command.staffban` |
 | [`/punish`](#punish) | Applies a configured punishment. | `staffmanager.command.punish` |
 | [`/warn`](#warn) | Warns a player. | `staffmanager.command.warn` |
-| [`/activate`](#activate) | Activates a player's staff status. | `staffmanager.command.activate` |
+| [`/activate staff`](#activate-staff) | Activates a player's staff status. | `staffmanager.command.activate` |
 | [`/approve`](#approve) | Approves a players staff egibility. | `staffmanager.command.approve` |
 | [`/pardon`](#pardon) | Pardons a moderation action. | `staffmanager.command.pardon` |
 | [`/status`](#status) | Displays a player's StaffManager status. | `staffmanager.command.status` |
@@ -178,3 +178,28 @@ Note (if the syntax if too confusing): The syntax is valid as long as argument 1
 
 **Default Permissions:**  
 None. Players cannot use any of the command's functionality by default.
+
+# `/activate staff`
+
+**Description:** Allows the player to activate their staff permissions
+
+**What does it do?**  
+It checks if the player has completed the requirements as soon as the command is run, if they did, it will give them the staff rank
+
+**Usage(s):**
+
+- `/activate staff`
+
+**Can deny execution if:**
+- Player didnt complete the required playtime
+- Player isnt approved and the server requires it
+- Player has no staff goal set
+- Player is staff banned or suspended
+
+**Permission(s):**
+
+- `staffmanager.command.activate` **gives access to** the command's functionality.
+
+**Default Permissions:**  
+
+* `staffmanager.command.activate` is by default accessible for everyone
