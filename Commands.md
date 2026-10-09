@@ -202,4 +202,29 @@ It checks if the player has completed the requirements as soon as the command is
 
 **Default Permissions:**  
 
-* `staffmanager.command.activate` is by default accessible for everyone
+* `staffmanager.command.activate` is by default accessible for everyone.
+
+# `/status`
+
+**Description:** Allows the player to see their staff progress
+
+**What does it do?**  
+It displays when no screen is mentioned according to [the default status screen order](Configuration#)
+
+**Usage(s):**
+
+- `/activate staff`
+
+**Can deny execution if:**
+- Player didnt complete the required playtime
+- Player isnt approved and the server requires it
+- Player has no staff goal set
+- Player is staff banned or suspended
+
+**Permission(s):**
+
+- `staffmanager.command.activate` **gives access to** the command's functionality.
+
+**Default Permissions:**  
+
+* `staffmanager.command.activate` is by default accessible for everyone.
