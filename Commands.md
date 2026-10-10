@@ -228,3 +228,22 @@ It displays when no screen is mentioned according to the [default status screen 
 
 * `staffmanager.command.status` is by default accessible for everyone.
 * `staffmanager.command.status.others` is accessible to only operators by default.
+
+# `/apply`
+
+**Description:** Allows the player to see the server's own rules/how-to to apply for staff (Note: StaffManager is not designed and will not manage your applications as this is a minecraft plugin, please use an external trusted application to manage applications)
+
+**What does it do?**  
+It shows the player how to apply in that specific server
+
+**Usage(s):**
+
+- `/apply`
+
+**Permission(s):**
+
+- `staffmanager.command.apply` **gives access to** the command's functionality.
+
+**Default Permissions:**  
+
+* `staffmanager.command.apply` is by default accessible for everyone.
