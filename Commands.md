@@ -231,7 +231,7 @@ It displays when no screen is mentioned according to the [default status screen 
 
 # `/apply`
 
-**Description:** Allows the player to see the server's own rules/how-to to apply for staff (Note: StaffManager is not designed and will not manage your applications as this is a minecraft plugin, please use an external trusted application to manage applications)
+**Description:** Allows the player to see the server's own rules/how-to to apply for staff [configurable here](Configuration#applyscreen) (Note: StaffManager is not designed and will not manage your applications as this is a minecraft plugin, please use an external trusted application to manage applications)
 
 **What does it do?**  
 It shows the player how to apply in that specific server
