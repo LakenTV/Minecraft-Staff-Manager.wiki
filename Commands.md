@@ -11,13 +11,15 @@ subcommands, arguments, permissions, and available options.
 | [`/demote`](#demote) | Removes a player's staff status. | `staffmanager.command.demote` |
 | [`/staffban`](#staffban) | Staff-bans a player. | `staffmanager.command.staffban` |
 | [`/punish`](#punish) | Applies a configured punishment. | `staffmanager.command.punish` |
-| [`/warn`](#warn) | Warns a player. | `staffmanager.command.warn` |
 | [`/activate staff`](#activate-staff) | Activates a player's staff status. | `staffmanager.command.activate` |
-| [`/approve`](#approve) | Approves a players staff egibility. | `staffmanager.command.approve` |
 | [`/pardon`](#pardon) | Pardons a moderation action. | `staffmanager.command.pardon` |
 | [`/status`](#status) | Displays a player's StaffManager status. | `staffmanager.command.status` |
 | [`/listplayers`](#listplayers) | Lists players known to StaffManager. | `staffmanager.command.listplayers` |
 | [`/apply`](#apply) | Displays staff application information. | `staffmanager.command.apply` |
+| [`/approve`](#approve) | Approves a players staff egibility. | `staffmanager.command.approve` |
+| [`/warn`](#warn) | Warns a player. | `staffmanager.command.warn` |
+| [`/staffmanager`](#staffmanager) | Manage basic functions of the plugin in a command form. | `staffmanager.command.staffmanager` |
+
 
 ---
 
