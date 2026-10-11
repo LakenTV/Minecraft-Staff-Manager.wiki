@@ -127,7 +127,7 @@ None. Players cannot use any of the command's functionality by default.
 **Description:** Pardons a players moderation or offence
 
 **What does it do?**  
-It removes a players moderation such as Warns, Staff bans, Suspensions, ServerBans and Mutes (if moderation provider is set to STAFFMANAGER, if not you may need another command to do it), and/or offenses
+It removes a players moderation such as Warns, Staff bans, Suspensions, ServerBans and Mutes (if [moderation provider](Configuration#moderationmoderation-provider) is set to STAFFMANAGER, if not you may need another command to do it), and/or offenses
 
 **Usage(s):**
 
