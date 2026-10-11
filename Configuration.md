@@ -1027,7 +1027,7 @@ The default configuration explains that:
 
 The `banscreen` section controls the ban screen shown when `STAFFMANAGER` is used as the moderation provider.
 
-> This section is only used when `moderation.moderation-provider` is set to `STAFFMANAGER`.
+> This section is only used when [`moderation.moderation-provider`](Configuration#moderationmoderation-provider) is set to `STAFFMANAGER`.
 
 If another moderation plugin handles bans, such as EssentialsX or LiteBans, its own ban-screen configuration should be used instead.
 
