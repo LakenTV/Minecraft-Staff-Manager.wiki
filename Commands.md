@@ -1,4 +1,3 @@
-# Commands
 
 This page documents all commands provided by StaffManager, including their
 subcommands, arguments, permissions, and available options.
