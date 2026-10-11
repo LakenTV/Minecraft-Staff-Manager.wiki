@@ -976,14 +976,18 @@ The `apply` section controls the appearance of `/apply`.
 
 Controls the instructions displayed at the top of `/apply`.
 
-The default configuration displays:
+The default configuration is:
 
-1. Minimum age requirement
-2. Discord requirement
-3. Honesty requirement
-4. Playtime requirement
-
-It also displays the `Rank Requirements` heading.
+```yaml
+- '&8:{fill|=|1}&8< &6APPLY &8>{fill|=|1}:'
+- ''
+- '&71. &fMust be &e13+ years old'
+- '&72. &fJoin our Discord &7(/discord)'
+- '&73. &fAnswer all questions honestly'
+- '&74. &fMeet the playtime requirement'
+- ''
+- '&eRank Requirements'
+```
 
 ### `rank-item`
 
@@ -996,15 +1000,26 @@ Available placeholders include:
 - `{rank-extended-name}`
 - `{rank-required-playtime-formatted}`
 
+The Default configuration is:
+
+```yaml
+- '&8» &b{rank-extended-name} &7- &f{rank-required-playtime-formatted}'
+```
+
 ### `footer`
 
 Controls the notes displayed at the bottom of `/apply`.
 
 The default configuration explains that:
 
-- Players may apply before reaching the required playtime.
-- Denied applications may be submitted again.
-- `/status` can be used to view staff status.
+```yaml
+- ''
+- '&eNotes'
+- '&8» &7You may apply before reaching the required playtime'
+- '&8» &7Denied applications may be submitted again'
+- '&8» &7Use &f/status &7to view staff status'
+- '&8:{fill|=|1}:'
+```
 
 ---
 
