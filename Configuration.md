@@ -8,7 +8,7 @@ This page documents every configuration option available in `config.yml`, includ
   - [`debug.text-render-engine`](#debugtext-render-engine)
   - [`debug.database-operations`](#debugdatabase-operations)
   - [`debug.text-elements-generation`](#debugtext-elements-generation)
-  - [`debug.debug.tab-completion`](#debugdebugtab-completion)
+  - [`debug.tab-completion`](#debugtab-completion)
 - [`staff`](#staff)
   - [`staff.warn-unverified-staff`](#staffwarn-unverified-staff)
   - [`staff.auto-verify-staff-when-has-lpgroup`](#staffauto-verify-staff-when-has-lpgroup)
