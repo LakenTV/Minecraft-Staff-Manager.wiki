@@ -1052,9 +1052,7 @@ Text placed before the reasons.
 
 Text placed between multiple reasons.
 
-Default:
-
-` | `
+Default: ` | `
 
 ### `suffix`
 
