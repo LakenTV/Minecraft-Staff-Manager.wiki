@@ -1010,7 +1010,7 @@ The Default configuration is:
 
 Controls the notes displayed at the bottom of `/apply`.
 
-The default configuration explains that:
+The default configuration is:
 
 ```yaml
 - ''
