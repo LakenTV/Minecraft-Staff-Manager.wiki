@@ -35,7 +35,7 @@ Before you proceding with this wiki page it is worth nothing that:
 **Description:** Promotes a player to a StaffManager staff rank.
 
 **What does it do?**  
-Sets the player's staff goal to the specified rank. The player does not immediately receive the target rank's permissions. Instead, their LuckPerms rank is set to the configured [trainee rank](../configuration#rankstrainee) while they progress toward their staff goal.
+Sets the player's staff goal to the specified rank. The player does not immediately receive the target rank's permissions. Instead, their LuckPerms rank is set to the configured [trainee rank](Configuration#rankstrainee) while they progress toward their staff goal.
 
 **Usage(s):**
 
