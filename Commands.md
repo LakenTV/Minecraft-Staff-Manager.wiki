@@ -173,7 +173,8 @@ Note (if the syntax if too confusing): The syntax is valid as long as argument 1
 
 **Permission(s):**
 
-- `staffmanager.command.punish` **gives access to** the command's functionality.
+- `staffmanager.command.punish` **gives access to** punishing a player using only the permissions they have, the other configured actions wont apply.
+- `staffmanager.bypass.punish-per-command-permissions` **gives access to** punishing a player using ALL configured actions, even if they dont have perms for one or more of them.
 
 **Default Permissions:**  
 None. Players cannot use any of the command's functionality by default.
