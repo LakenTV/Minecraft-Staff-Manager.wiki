@@ -1,6 +1,8 @@
+This page will tell every value and what it does, covering `config.yml` and `definitions.yml`
+
 # Configuration file `config.yml`
 
-This page documents every configuration option available in `config.yml`, including what each option does and how its value affects StaffManager.
+This section documents every configuration option available in `config.yml`, including what each option does and how its value affects StaffManager.
 
 ## Contents
 
