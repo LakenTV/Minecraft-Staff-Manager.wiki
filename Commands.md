@@ -249,3 +249,21 @@ It shows the player how to apply in that specific server
 **Default Permissions:**  
 
 * `staffmanager.command.apply` is by default accessible for everyone.
+
+# `/approve`
+
+**Description:** Approves a player for staff
+
+**What does it it do?**
+Approves a player for staff, if the server requires a player to be approved to activate their staff.
+
+**Usage(s):**
+
+- `/approve <player>`
+
+**Permission(s):**
+
+- `staffmanager.command.approve` **gives access to** the command's functionality.
+
+**Default Permissions:**  
+None. Players cannot use any of the command's functionality by default.
