@@ -267,3 +267,58 @@ Approves a player for staff, if the server requires a player to be approved to a
 
 **Default Permissions:**  
 None. Players cannot use any of the command's functionality by default.
+
+# `/warn`
+
+**Description:** Warns a player with an in-game message
+
+**What does it it do?**
+Warns a player with an in-game message and adds a WARN offence to their record
+
+**Usage(s):**
+
+- `/warn <player> [#category] [reason]...`
+
+**Permission(s):**
+
+- `staffmanager.command.warn` **gives access to** the command's functionality.
+
+**Default Permissions:**  
+None. Players cannot use any of the command's functionality by default.
+
+# `/staffmanager`
+
+**Aliases:** `/sm`
+
+**Description:** Manage basic functions of the plugin in a command form
+
+**What does it it do?**
+It allows you to reload, disapprove, grant a rank and print a players data for debugging purposes
+
+**Usage(s):**
+
+- `/staffmanager`
+  - Shows basic info about the plugin such as plugin version and how to get help for all commands
+
+- `/staffmanager disapprovePlayer <player>`
+  - Disapproves the player, being the exact command opposite of `/approve`, useful if you changed your mind, or you approved a player by accident
+
+- `/staffmanager grantRank <player> <rank>`
+  - Automatically sets up the player data to have the staff rank you want, giving also the luckperms rank right away, useful if you already trust a friend of yours or a player to want to skip the procedure
+
+- `/staffmanager printPlayerData <player>`
+  - Displays all data staffmanager has and uses for that player, the screen is not configurable and untranslateable, useful if you want to report a bug more precisely or want to know any data that `/status` doesnt show
+
+- `/staffmanager reload`
+  - Reloads the plugins configuration `config.yml`, definitions `definitions.yml` and the language files and messages
+
+**Permission(s):**
+
+- `staffmanager.command.staffmanager` **gives access to** command `/staffmanager`
+- `staffmanager.command.staffmanager.disapproveplayer` **gives access to** subcommand `disapprovePlayer`
+- `staffmanager.command.staffmanager.grankRank` **gives access to** subcommand `grankRank`
+- `staffmanager.command.staffmanager.printPlayerData` **gives access to** subcommand `printPlayerData`
+- `staffmanager.command.staffmanager.reload` **gives access to** subcommand `reload`
+
+**Default Permissions:**  
+- `staffmanager.command.staffmanager` - Players can run and only run `/staffmanager` by default
