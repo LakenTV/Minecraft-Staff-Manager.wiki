@@ -6,6 +6,8 @@ This section documents every configuration option available in `config.yml`, inc
 
 ## Contents
 
+### `config.yml`
+
 - [`debug`](#debug)
   - [`debug.text-render-engine`](#debugtext-render-engine)
   - [`debug.database-operations`](#debugdatabase-operations)
