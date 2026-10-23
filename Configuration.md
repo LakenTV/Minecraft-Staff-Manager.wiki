@@ -27,6 +27,7 @@ This section documents every configuration option available in `config.yml`, inc
   - [`behaviour.approve`](#behaviourapprove)
   - [`behaviour.activate`](#behaviouractivate)
   - [`behaviour.warn`](#behaviourwarn)
+  - [`behaviour.listplayers`](#behaviourlistplayers)
 - [`moderation`](#moderation)
   - [`moderation.add-to-offenses-on-manual-moderation`](#moderationadd-to-offenses-on-manual-moderation)
   - [`moderation.time-punishment-calculation-method`](#moderationtime-punishment-calculation-method)
@@ -337,6 +338,20 @@ Controls whether a reason is required when manually warning a player.
 **If `true`:** A reason must be provided.
 
 **If `false`:** A reason is optional.
+
+---
+
+### `behaviour.listplayers`
+
+Settings related to `/listplayers`.
+
+#### `behaviour.listplayers.max-players-per-page`
+
+**Type:** `int`  
+**Default:** `10`
+
+**What does it do?**  
+Sets the maximum players a single page in `/listplayers` can display
 
 ---
 
