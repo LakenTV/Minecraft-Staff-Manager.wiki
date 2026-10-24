@@ -1087,6 +1087,8 @@ This file is used so you can set up multiple staff groups and categories for `/p
 
 ## `meta`
 
+How the category "looks" such as name and reason
+
 ### `name`
 
 Sets the display name of he category
@@ -1103,3 +1105,108 @@ Examples:
   This can also be included in ban reasons and other supported moderation messages when the category is used without a custom reason.
 
 ---
+
+## `actions`
+
+Defines the actions performed by /punish when this category is selected.
+
+- You can configure a different punishment for each offense.
+- Each list entry represents one offense level, starting with the first.
+- Once the configured entries are exhausted, the last entry is reused for all subsequent offenses.
+
+You can also configure multiple actions for a single offense level.
+Actions without a '-' prefix belong to the current offense level.
+
+Example:
+
+```yaml
+actions:
+    - warn: ~
+      ConsoleCommand: 'kill {target-name}'
+    - serverban: 3d
+```
+
+### Built-in actions
+
+- Duration syntax and permanent-duration support depend on the action
+  and StaffManager's supported duration formats.
+- Each '-' entry starts a new offense level.
+  Additional actions under the same level are grouped together.
+
+---
+
+warn: ~
+  - Issues a warning to the target. Uses the category's default reason
+    when applicable.
+
+---
+
+clear: ~
+  - Clears the target's inventory.
+
+---
+
+serverban: <duration>
+  - Bans the target from the server for the specified duration.
+
+---
+
+mute: <duration>
+  - Mutes the target for the specified duration.
+
+---
+
+demote: ~
+  - Demotes the target.
+
+---
+
+suspend: <duration>
+  - Suspends the target for the specified duration.
+
+staffban: <duration>
+  - Blacklists the target from staff for the specified duration.
+
+---
+
+Custom commands:
+  - Custom commands allow you to run other commands as part of
+    a punishment. Each command type determines who executes it.
+
+  - ConsoleCommand: <command>
+     Executes the command as the server console.
+
+  - SenderCommand: <command>
+      Executes the command as the original sender of /punish.
+      The sender must have permission to execute that command.
+
+  - TargetCommand: <command>
+      Executes the command as the player being punished.
+
+---
+
+Custom command placeholders:
+  - {target-name}  - Username of the player being punished.
+  - {sender-name}  - Username of the original /punish sender.
+  - {target-uuid}  - UUID of the player being punished.
+  - {sender-uuid}  - UUID of the original /punish sender.
+
+---
+
+Custom command examples:
+  - ConsoleCommand: co rollback user:{target-name} time:30d radius:#global
+  - ConsoleCommand: sm printPlayerData {target-name}
+
+---
+
+Permissions:
+- Built-in actions and custom commands executed by the sender may
+  require the sender to have the relevant command permissions.
+
+- StaffManager command permissions follow the staffmanager.command.*
+  permission namespace. For example, staffmanager.command.warn.
+
+- To bypass /punish's per-command permission checks, grant: `staffmanager.bypass.punish-per-command-permissions`
+
+- Use this bypass carefully, as it may allow staff to apply configured
+  punishments without having every individual command permission.
