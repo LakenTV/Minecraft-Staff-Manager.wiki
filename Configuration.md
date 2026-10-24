@@ -55,7 +55,7 @@ This page will tell every value and what it does, covering `config.yml` and `def
 - [`punishments`](#punishments)
   - [`meta`](#meta)
   - [`actions`](#actions)
-- [`ranks`](#ranks)
+- [`ranks`](#ranks-2)
 
 # Configuration file `config.yml`
 
