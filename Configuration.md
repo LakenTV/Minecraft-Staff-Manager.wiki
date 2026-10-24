@@ -2,7 +2,7 @@ This page will tell every value and what it does, covering `config.yml` and `def
 
 ## Contents
 
-### `config.yml`
+### [`config.yml`](#configuration-file-configyml)
 
 - [`debug`](#debug)
   - [`debug.text-render-engine`](#debugtext-render-engine)
