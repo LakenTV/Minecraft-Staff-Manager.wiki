@@ -55,8 +55,6 @@ This page will tell every value and what it does, covering `config.yml` and `def
 
 This section documents every configuration option available in `config.yml`, including what each option does and how its value affects StaffManager.
 
----
-
 ## `debug`
 
 The `debug` section contains options useful when developing or troubleshooting StaffManager.
