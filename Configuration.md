@@ -55,7 +55,7 @@ This page will tell every value and what it does, covering `config.yml` and `def
 - [`punishments`](#punishments)
   - [`meta`](#meta)
   - [`actions`](#actions)
-
+- [`ranks`](#ranks)
 
 # Configuration file `config.yml`
 
@@ -1228,6 +1228,8 @@ StaffManager is designed to only manage in luckperms the staff ranks here, leavi
 
 **NOTE:** The name you are giving to the staff rank must exactly match the name of the luckperms group name you want
 
+---
+
 ### `required_playtime`
 
 Sets the required staff playtime to the player being able to activate their staff
@@ -1235,6 +1237,7 @@ Sets the required staff playtime to the player being able to activate their staf
 **Type:** `Duration`
 **Default:** `8h` (the default file has 6 groups, the first one is shown)
 
+---
 ### `extended_name`
 
 Sets how will this staff rank show iin staffmanager commands,
