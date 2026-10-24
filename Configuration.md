@@ -1245,6 +1245,8 @@ defaults to the Luckperms group's display name if empty.
 
 **Type:** `Text`
 
+---
+
 ### `staff-count-limit`
 
 Sets how much players can have this staff rank, `-1` for no limit.
