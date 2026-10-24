@@ -1135,36 +1135,38 @@ actions:
 
 ---
 
-warn: ~
+`warn: ~`
   - Issues a warning to the target. Uses the category's default reason
     when applicable.
 
 ---
 
-clear: ~
+`clear: ~`
   - Clears the target's inventory.
 
 ---
 
-serverban: <duration>
+`serverban: <duration>`
   - Bans the target from the server for the specified duration.
 
 ---
 
-mute: <duration>
+`mute: <duration>`
   - Mutes the target for the specified duration.
 
 ---
 
-demote: ~
+`demote: ~`
   - Demotes the target.
 
 ---
 
-suspend: <duration>
+`suspend: <duration>`
   - Suspends the target for the specified duration.
 
-staffban: <duration>
+---
+
+`staffban: <duration>`
   - Blacklists the target from staff for the specified duration.
 
 ---
@@ -1173,14 +1175,14 @@ Custom commands:
   - Custom commands allow you to run other commands as part of
     a punishment. Each command type determines who executes it.
 
-  - ConsoleCommand: <command>
+  - `ConsoleCommand: <command>`
      Executes the command as the server console.
 
-  - SenderCommand: <command>
+  - `SenderCommand: <command>`
       Executes the command as the original sender of /punish.
       The sender must have permission to execute that command.
 
-  - TargetCommand: <command>
+  - `TargetCommand: <command>`
       Executes the command as the player being punished.
 
 ---
@@ -1194,8 +1196,11 @@ Custom command placeholders:
 ---
 
 Custom command examples:
-  - ConsoleCommand: co rollback user:{target-name} time:30d radius:#global
-  - ConsoleCommand: sm printPlayerData {target-name}
+
+```yaml
+- ConsoleCommand: co rollback user:{target-name} time:30d radius:#global
+- ConsoleCommand: sm printPlayerData {target-name}
+```
 
 ---
 
