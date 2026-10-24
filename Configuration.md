@@ -1135,43 +1135,43 @@ actions:
 
 ---
 
-`warn: ~`
+### `warn: ~`
   - Issues a warning to the target. Uses the category's default reason
     when applicable.
 
 ---
 
-`clear: ~`
+### `clear: ~`
   - Clears the target's inventory.
 
 ---
 
-`serverban: <duration>`
+### `serverban: <duration>`
   - Bans the target from the server for the specified duration.
 
 ---
 
-`mute: <duration>`
+### `mute: <duration>`
   - Mutes the target for the specified duration.
 
 ---
 
-`demote: ~`
+### `demote: ~`
   - Demotes the target.
 
 ---
 
-`suspend: <duration>`
+### `suspend: <duration>`
   - Suspends the target for the specified duration.
 
 ---
 
-`staffban: <duration>`
+### `staffban: <duration>`
   - Blacklists the target from staff for the specified duration.
 
 ---
 
-Custom commands:
+### Custom commands:
   - Custom commands allow you to run other commands as part of
     a punishment. Each command type determines who executes it.
 
@@ -1187,7 +1187,7 @@ Custom commands:
 
 ---
 
-Custom command placeholders:
+### Custom command placeholders:
   - {target-name}  - Username of the player being punished.
   - {sender-name}  - Username of the original /punish sender.
   - {target-uuid}  - UUID of the player being punished.
@@ -1204,7 +1204,7 @@ Custom command examples:
 
 ---
 
-Permissions:
+### Permissions:
 - Built-in actions and custom commands executed by the sender may
   require the sender to have the relevant command permissions.
 
