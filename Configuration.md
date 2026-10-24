@@ -1219,3 +1219,33 @@ Custom command examples:
 
 - Use this bypass carefully, as it may allow staff to apply configured
   punishments without having every individual command permission.
+
+## `ranks`
+
+Defines each and every staff rank that staffmanager can manage.
+
+StaffManager is designed to only manage in luckperms the staff ranks here, leaving other luckperms groups untouched.
+
+**NOTE:** The name you are giving to the staff rank must exactly match the name of the luckperms group name you want
+
+### `required_playtime`
+
+Sets the required staff playtime to the player being able to activate their staff
+
+**Type:** `Duration`
+**Default:** `8h` (the default file has 6 groups, the first one is shown)
+
+### `extended_name`
+
+Sets how will this staff rank show iin staffmanager commands,
+defaults to the Luckperms group's display name if empty.
+
+**Type:** `Text`
+
+### `staff-count-limit`
+
+Sets how much players can have this staff rank, `-1` for no limit.
+`/staffmanager grantRank` bypasses this.
+
+**Type:** `Integer`
+**Default:** `-1`
