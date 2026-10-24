@@ -52,8 +52,10 @@ This page will tell every value and what it does, covering `config.yml` and `def
 - [`banscreen`](#banscreen)
 
 ### [`definitions.yml`](#definitions-file-definitionsyml)
-- [`meta`](#meta)
-- [`name`](#name)
+- [`punishments`](#punishments)
+  - [`meta`](#meta)
+  - [`actions`](#actions)
+
 
 # Configuration file `config.yml`
 
