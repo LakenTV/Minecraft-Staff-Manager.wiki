@@ -1078,3 +1078,28 @@ Default: ` | `
 Text placed after the reasons.
 
 # Definitions file `definitions.yml`
+
+This file is used so you can set up multiple staff groups and categories for `/punish`
+
+---
+
+# `punishments`
+
+## `meta`
+
+### `name`
+
+Sets the display name of he category
+
+---
+
+### `reason`
+
+Default reason associated with this category.
+Used to prefill or append a reason in supported moderation commands.
+Examples:
+- /warn <player> #cheating KillAura
+  If the category reason is "Cheating", the resulting reason becomes: "Cheating: Kill Aura"
+  This can also be included in ban reasons and other supported moderation messages when the category is used without a custom reason.
+
+---
