@@ -51,6 +51,8 @@ This page will tell every value and what it does, covering `config.yml` and `def
 - [`apply`](#apply)
 - [`banscreen`](#banscreen)
 
+### [`definitions.yml`](#definitions-file-definitionsyml)
+
 # Configuration file `config.yml`
 
 This section documents every configuration option available in `config.yml`, including what each option does and how its value affects StaffManager.
@@ -1074,3 +1076,5 @@ Default: ` | `
 ### `suffix`
 
 Text placed after the reasons.
+
+# Definitions file `definitions.yml`
